@@ -55,4 +55,5 @@ A full-stack authentication dashboard built with **Vanilla JavaScript**, **Node.
 * Building cleaner and more maintainable application architecture
 
 👩‍💻 Author
+
 Hafsa Nazir
