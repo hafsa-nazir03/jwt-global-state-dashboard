@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+
+html,
+body{
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+}
+
+body{
+    font-family: "Libertinus Serif",serif;
+     background: linear-gradient(135deg,  #C7D2FE, #F8FAFC);
+    /*simple background = poory page par same color, jab ky gradient means transition from one color to another.to right, bottom deg main diagonal ki traf color change hota hai*/
+    text-align: center;
+}
+
+h1{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1E293B;
+    text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.08);
+   text-align: center;
+}
+
+p{
+    color: #1E293B;
+    font-weight: 600;
+    font-size: 1.1rem;
+     text-shadow: 1px 2px 3px rgba(0, 0, 0, 0.08);
+}
+
+.info{
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 40px;
+    border-radius: 20px;
+    width: 600px;
+    margin: 30px auto;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.15);
+    position: relative;
+    z-index: 1;
+}
+
+.info:hover{
+    transform: translateY(-3px);
+}
+
+.logout{
+   padding: 12px 24px;
+   border-radius: 8px;
+   border: none;
+   cursor: pointer;
+   color: #ffffff;
+    background-color: #2563EB;
+    margin-top: 20px;
+    transition: 0.3s;
+    height: 45px;
+    width: 160px;
+    transition: transform 0.2s cubic-bezier(0.16,1,0.3,1), box-shadow 0.2s cubic-bezier(0.16,1,0.3,1),
+    background-color 0.2s ease;
+}
+
+.logout:hover{
+background-color: #1D4ED8;
+transform: translateY(-2px);
+box-shadow: 0 10px 15px -3px rgba(30,70,32,0.35);
+}
+
+#loading{
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+.spinner{
+    width: 30px;
+    height: 50px;
+    border: 5px solid #d6d6d6;
+    border-top: 5px solid #4f46e5;/*Uper wala border blue hai, baki grey hai to aesy lagy ga ky ghoom rha hai*/
+    border-radius: 50%;
+    animation: spin 1s linear infinite;/*1sec main full circle complete, hamesha ghoomy ga, linear = same speed*/
+}
+#loading p{
+    margin-top: 12px;
+    font-size: 18px;
+    color: #555;
+}
+
+#profile-content{
+    display: none;
+}
+
+#empty-state{
+    display: none;
+    text-align: center;
+    margin-top: 40px;
+}
+
+#empty-state h2{
+    color: #555;
+}
+
+#empty-state p{
+    color: gray;
+}
+
+
+@keyframes spin {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+@media (max-width: 768px){
+
+    body{
+        padding: 20px 15px;
+    }
+
+    h1{
+        font-size: 2rem;
+        margin: 25px 0;
+    }
+
+    .info{
+        width: 100%;
+        max-width: 350px;
+        padding: 25px 20px;
+        box-sizing: border-box;
+    }
+
+    p{
+        font-size: 1rem;
+    }
+
+    .logout{
+        width: 100%;
+    }
+
+}

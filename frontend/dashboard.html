@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashboard.css">
+    <title>Dashboard</title>
+</head>
+<body>
+    
+    <div class="Information">
+    <h1 id="heading"></h1>
+    <div class="info">
+        
+        <p>Manage your account securely.</p> 
+    <div id="loading"><!--Spinner ky liye hai -->
+    <div class="spinner"></div>
+    <p>Fetching your profile...</p>
+    </div>
+
+      <div id="profile-content">
+
+    <p>👤 User Profile</p>
+    <div id="user-info"></div>
+    <p> Status : 🟢 Authenticated</p>
+    <button class="logout" id="logout">Logout</button>
+    </div>
+    </div>
+    <div id="empty-state">
+        <h2>📭 No Profile Found</h2>
+        <p>We couldn't load your profile information.</p>
+    </div>
+    <script type="module" src="dashboard.js"></script>
+</body>
+</html>
